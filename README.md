@@ -1,6 +1,31 @@
 # Runet Open Directory Statistics (ZONE RU)
 
 > Автоматически обновляемая сводка структуры живого Рунета на базе открытого реестра **[ZONE RU](https://zoneru.ru/)**.
+
+
+## 🤖 Official MCP Server for AI Agents (`zoneru-mcp`)
+
+You can query the live ZONE RU registry (**643,000+ Russian business websites**, **1.18M+ tech stack profiles**, **60,900+ FNS legal-entity profiles**) directly from **Cursor**, **Claude Desktop**, **Antigravity**, **Windsurf**, or **n8n** via Model Context Protocol (**60 requests/day free, no API key required**).
+
+- **Streamable HTTP endpoint:** `https://zoneru.ru/api/mcp.php`
+- **Dedicated MCP repo & stdio bridge:** https://github.com/addxz342-jpg/zoneru-mcp
+- **Docs & live playground:** https://zoneru.ru/mcp/
+
+```json
+{
+  "mcpServers": {
+    "zoneru": {
+      "url": "https://zoneru.ru/api/mcp.php"
+    }
+  }
+}
+```
+
+**Available MCP tools:** `lookup_domain`, `search_companies`, `batch_lookup_domains` (up to 25 domains/call), `list_categories_and_regions`, `registry_stats`.
+
+
+> **RU:** Официальный бесплатный MCP-сервер ZONE RU подключается к Cursor, Claude Desktop, Antigravity и n8n за 30 секунд (60 запросов/сут без ключа). Агент получает контакты, техпаспорт (CMS, ASN, DNS/MX, 152-ФЗ) и открытые данные ФНС 2025 напрямую по JSON-RPC. Документация и песочница: https://zoneru.ru/mcp/
+
 > Дата обновления: **2026-12-07**
 
 ## Ключевые показатели
